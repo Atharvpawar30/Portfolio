@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<!--
+  =============================================================================
+  QUICK SETUP GUIDE — WHERE TO DROP IN YOUR PERSONAL LINKS & FILES
+  =============================================================================
+  1. RESUME PDF FILE:
+     Place your PDF at: assets/Atharv_Pawar_Resume.pdf
+     Linked on the Navbar & Hero "Download Resume" buttons (search: assets/Atharv_Pawar_Resume.pdf).
+  2. GITHUB PROFILE URL:
+     Search & replace "https://github.com/YOUR_GITHUB_USERNAME" in:
+     - Hero social links, Contact/Footer links (in index.html).
+  3. LIVE PROJECT & REPO LINKS:
+     Search & replace "YOUR_LIVE_LINK" and "YOUR_REPO_LINK" in the
+     Projects section below (index.html) for each of the 4 project cards.
+  4. FORMSPREE FORM ID:
+     Update the <form> action attribute in the Contact section below:
+     action="https://formspree.io/f/YOUR_FORM_ID"
+  =============================================================================
+-->
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atharv Pawar | AI &amp; Data Science Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Atharv Pawar — Final-year B.E. Artificial Intelligence & Data Science student building ML pipelines, LLM-powered systems, and interactive web applications." />
+
+  <!-- Google Fonts: Space Grotesk, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Intellectual Neural Network Background Canvas -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#about" class="brand">
+        <span class="brand-mark">AP</span>
+        <span class="brand-text font-mono">Atharv Pawar</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle Dark and Light Mode"
+          title="Toggle Dark / Light Mode">
+          <!-- Sun Icon (shown in Dark Mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <!-- Moon Icon (shown in Light Mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <!-- 1. RESUME PDF LINK -->
+        <a href="assets/Atharv_Pawar_Resume.pdf" download class="btn btn-primary btn-sm nav-resume-btn">
+          <span>Download Resume</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Navigation Menu"
+          aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer container" id="mobile-drawer">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="assets/Atharv_Pawar_Resume.pdf" download class="btn btn-primary btn-sm">
+        Download Resume
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="about" class="hero section">
+      <div class="container hero-content">
+        <div class="hero-badge font-mono">
+          <span class="pulse-dot"></span>
+          <span>Open to Data Science, ML &amp; AI Roles</span>
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I&apos;m <span class="gradient-text">Atharv Pawar</span>
+        </h1>
+
+        <div class="typing-row font-mono" aria-live="polite">
+          <span class="typing-prefix">&gt;_</span>
+          <span id="typing-text">B.E. AI &amp; Data Science Student</span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-bio">
+          Final-year B.E. Artificial Intelligence &amp; Data Science student at S.B. Patil College
+          of Engineering, Indapur (CGPA: 9.24/10.00), focused on building practical ML pipelines,
+          LLM-powered systems, and interactive web applications.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Live Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="assets/Atharv_Pawar_Resume.pdf" download class="btn btn-secondary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </a>
+        </div>
+
+        <div class="hero-links">
+          <a href="https://www.linkedin.com/in/atharv-pawar-ds" target="_blank" rel="noopener noreferrer"
+            class="social-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z">
+              </path>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+
+          <!-- 2. GITHUB PROFILE URL — Replace YOUR_GITHUB_USERNAME with your exact handle -->
+          <a href="https://github.com/Atharvpawar30" target="_blank" rel="noopener noreferrer" class="social-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z">
+              </path>
+            </svg>
+            <span>GitHub</span>
+          </a>
+
+          <a href="mailto:atharv.pawar.ds@gmail.com" class="social-pill">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span>atharv.pawar.ds@gmail.com</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Stats / Highlights Bar -->
+    <section class="stats-section" aria-label="Highlights">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="glass-card stat-card">
+            <div class="stat-value font-mono">
+              <span class="counter" data-target="9.24" data-decimals="2">0</span>
+            </div>
+            <div class="stat-label">CGPA / 10.00</div>
+          </div>
+
+          <div class="glass-card stat-card">
+            <div class="stat-value font-mono">
+              <span class="counter" data-target="4" data-decimals="0">0</span>+
+            </div>
+            <div class="stat-label">End-to-End AI &amp; Data Projects</div>
+          </div>
+
+          <div class="glass-card stat-card">
+            <div class="stat-value font-mono">
+              <span class="counter" data-target="2" data-decimals="0">0</span>nd Prize
+            </div>
+            <div class="stat-label">Ignite Ideas 2026</div>
+          </div>
+
+          <div class="glass-card stat-card">
+            <div class="stat-value font-mono">
+              Round <span class="counter" data-target="2" data-decimals="0">0</span>
+            </div>
+            <div class="stat-label">Naukri Campus Young Turks</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">// SELECTED WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Filter by domain, launch live demos or GitHub repositories, and inspect architecture
+            details.
+          </p>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Project Categories">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="ai-llm">AI &amp; LLM</button>
+          <button type="button" class="filter-btn" data-filter="data-science">Data Science</button>
+          <button type="button" class="filter-btn" data-filter="web-apps">Web Apps</button>
+        </div>
+
+        <!-- 3. LIVE PROJECT & REPO LINKS — Replace YOUR_LIVE_LINK and YOUR_REPO_LINK below -->
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="glass-card project-card reveal" data-category="ai-llm" data-project-id="d2d">
+            <div class="project-top">
+              <span class="category-badge font-mono">AI &amp; LLM</span>
+              <h3 class="project-title">AI-Driven Intelligent Database Construction (D2D)</h3>
+              <p class="project-summary">
+                Final-year capstone converting unstructured PDFs, images, and text into validated
+                SQLite, PostgreSQL, and ChromaDB databases.
+              </p>
+            </div>
+            <div class="tech-pills">
+              <span class="pill">PaddleOCR</span>
+              <span class="pill">LLM Schema Gen</span>
+              <span class="pill">Python</span>
+              <span class="pill">SQLAlchemy</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">SQLite</span>
+              <span class="pill">ChromaDB</span>
+            </div>
+            <div class="project-actions">
+              <a href="YOUR_LIVE_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                Live Demo
+              </a>
+              <a href="YOUR_REPO_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-ghost btn-xs view-details-btn" data-project="d2d">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card project-card reveal" data-category="data-science" data-project-id="churn">
+            <div class="project-top">
+              <span class="category-badge font-mono">Data Science</span>
+              <h3 class="project-title">Customer Churn Prediction &amp; Analytics Platform</h3>
+              <p class="project-summary">
+                End-to-end churn prediction platform with user authentication, CSV scoring, and
+                interactive analytics dashboard.
+              </p>
+            </div>
+            <div class="tech-pills">
+              <span class="pill">Python</span>
+              <span class="pill">FastAPI</span>
+              <span class="pill">Streamlit</span>
+              <span class="pill">SQL</span>
+              <span class="pill">Pandas</span>
+              <span class="pill">Scikit-learn</span>
+              <span class="pill">Supabase</span>
+            </div>
+            <div class="project-actions">
+              <a href="YOUR_LIVE_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                Live Demo
+              </a>
+              <a href="https://github.com/Atharvpawar30/churn-production" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-xs">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-ghost btn-xs view-details-btn" data-project="churn">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card project-card reveal" data-category="data-science" data-project-id="curetrack">
+            <div class="project-top">
+              <span class="category-badge font-mono">Data Science</span>
+              <h3 class="project-title">CureTrack Analysis</h3>
+              <p class="project-summary">
+                AI-powered hospital management system featuring treatment analytics and cure-rate
+                tracking.
+              </p>
+            </div>
+            <div class="tech-pills">
+              <span class="pill">Python</span>
+              <span class="pill">Data Analytics</span>
+              <span class="pill">Machine Learning</span>
+              <span class="pill">Interactive Dashboards</span>
+            </div>
+            <div class="project-actions">
+              <a href="YOUR_LIVE_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                Live Demo
+              </a>
+              <a href="https://github.com/Atharvpawar30/CureTrackAnalysis" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary btn-xs">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-ghost btn-xs view-details-btn" data-project="curetrack">
+                View Details
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="glass-card project-card reveal" data-category="web-apps" data-project-id="college-nav">
+            <div class="project-top">
+              <span class="category-badge font-mono">Web Apps</span>
+              <h3 class="project-title">College Navigator</h3>
+              <p class="project-summary">
+                Web application recommending Maharashtra engineering colleges based on MHT-CET
+                scores.
+              </p>
+            </div>
+            <div class="tech-pills">
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">JSON</span>
+            </div>
+            <div class="project-actions">
+              <a href="YOUR_LIVE_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-xs">
+                Live Demo
+              </a>
+              <a href="YOUR_REPO_LINK" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-xs">
+                GitHub
+              </a>
+              <button type="button" class="btn btn-ghost btn-xs view-details-btn" data-project="college-nav">
+                View Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Structured Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">// TECHNICAL STACK</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-card reveal">
+            <h3 class="skill-card-title">Languages &amp; Core</h3>
+            <div class="tech-pills">
+              <span class="pill">Python</span>
+              <span class="pill">SQL</span>
+              <span class="pill">HTML</span>
+              <span class="pill">CSS</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <h3 class="skill-card-title">Data &amp; ML</h3>
+            <div class="tech-pills">
+              <span class="pill">Pandas</span>
+              <span class="pill">NumPy</span>
+              <span class="pill">Scikit-learn</span>
+              <span class="pill">PaddleOCR</span>
+              <span class="pill">LLM Pipelines</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <h3 class="skill-card-title">Backend &amp; Databases</h3>
+            <div class="tech-pills">
+              <span class="pill">FastAPI</span>
+              <span class="pill">SQLAlchemy</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">SQLite</span>
+              <span class="pill">ChromaDB</span>
+              <span class="pill">Dash</span>
+              <span class="pill">Streamlit</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-card reveal">
+            <h3 class="skill-card-title">Tools</h3>
+            <div class="tech-pills">
+              <span class="pill">Git / GitHub</span>
+              <span class="pill">Jupyter Notebook</span>
+              <span class="pill">VS Code</span>
+              <span class="pill">Cursor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience, Achievements & Certifications Timeline -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">// JOURNEY</span>
+          <h2 class="section-title">Experience &amp; Achievements</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-tag font-mono">INTERNSHIP</span>
+              <h3>Data Science &amp; Software Development Intern</h3>
+              <p class="timeline-org">ProAzure Software Solutions, Pune</p>
+              <p class="timeline-desc">
+                Built a customer churn prediction solution with Python, SQL, and Pandas, handling
+                data preprocessing, feature preparation, and model evaluation.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot accent-amber"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-tag font-mono">AWARD • 2026</span>
+              <h3>2nd Prize — Ignite Ideas 2026</h3>
+              <p class="timeline-org">Idea Pitching Contest • R&amp;D Dept. &amp; IQAC, SBPCOE Indapur</p>
+              <p class="timeline-desc">
+                Awarded 2nd Prize for presenting an innovative AI-driven engineering solution.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot accent-violet"></div>
+            <div class="glass-card timeline-card">
+              <span class="timeline-tag font-mono">CERTIFICATIONS</span>
+              <h3>Verified Technical Credentials</h3>
+              <p class="timeline-org">NPTEL &amp; Kaggle</p>
+              <p class="timeline-desc">
+                <strong>NPTEL:</strong> Python for Data Science, Database Management System (DBMS).
+                <br />
+                <strong>Kaggle:</strong> Intro to Deep Learning.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow font-mono">// GET IN TOUCH</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">
+            Send a message directly or copy my email for internship and entry-level opportunities.
+          </p>
+        </div>
+
+        <div class="contact-layout reveal">
+          <div class="glass-card contact-info-card">
+            <h3>Direct Channels</h3>
+            <p class="contact-note">
+              Available for Data Science, Machine Learning, AI Engineering, and Software
+              Development roles.
+            </p>
+
+            <div class="email-copy-box">
+              <span class="font-mono email-address" id="email-text">atharv.pawar.ds@gmail.com</span>
+              <button type="button" id="copy-email-btn" class="btn btn-secondary btn-xs">
+                Copy Email
+              </button>
+            </div>
+
+            <div class="contact-fallbacks">
+              <a href="mailto:atharv.pawar.ds@gmail.com" class="btn btn-ghost btn-sm">
+                Open Default Mail Client
+              </a>
+            </div>
+          </div>
+
+          <!-- 4. FORMSPREE FORM ID — Replace YOUR_FORM_ID with your Formspree endpoint ID -->
+          <form class="glass-card contact-form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID"
+            method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Role / Collaboration" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <a href="mailto:atharv.pawar.ds@gmail.com" class="btn btn-secondary">
+                Email Directly
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="font-mono">© 2026 Atharv Pawar</span>
+      <div class="footer-icons">
+        <a href="https://www.linkedin.com/in/atharv-pawar-ds" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z">
+            </path>
+          </svg>
+        </a>
+        <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z">
+            </path>
+          </svg>
+        </a>
+        <a href="mailto:atharv.pawar.ds@gmail.com" aria-label="Email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="glass-card modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="category-badge font-mono" id="modal-category">Category</span>
+          <h3 id="modal-title" class="modal-title">Project Title</h3>
+        </div>
+        <button type="button" id="modal-close" class="icon-btn" aria-label="Close Modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-block">
+          <h4 class="font-mono">Problem</h4>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="modal-block">
+          <h4 class="font-mono">Approach &amp; Architecture</h4>
+          <p id="modal-approach"></p>
+        </div>
+        <div class="modal-block">
+          <h4 class="font-mono">Key Impact</h4>
+          <p id="modal-impact"></p>
+        </div>
+        <div class="tech-pills" id="modal-tech"></div>
+      </div>
+
+      <div class="modal-footer">
+        <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Live Demo
+        </a>
+        <a id="modal-repo-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast font-mono" id="toast" role="status" aria-live="polite">Copied!</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
